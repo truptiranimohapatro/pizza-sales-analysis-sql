@@ -92,9 +92,9 @@ The results can support:
 
 Aspiring Data Analyst | Excel | Power BI | MySQL | Python
 
-🔗 GitHub: [truptiranimohapatro](https://github.com/truptiranimohapatro)
+🔗 GitHub: (https://github.com/truptiranimohapatro)
 
-🔗 LinkedIn: [Connect with me](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true)
+🔗 LinkedIn: (https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true)
 
 ---
 
