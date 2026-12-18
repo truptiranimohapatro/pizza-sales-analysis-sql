@@ -23,7 +23,7 @@ The analysis uses SQL queries to calculate revenue, compare pizza categories, an
 
 ## 🔍 SQL Analysis
 
-### 1. Top 3 Pizza Types by Revenue in Each Category
+### Top 3 Pizza Types by Revenue in Each Category
 
 **Business Question:** Which are the top 3 pizza types based on revenue for each pizza category?
 
@@ -44,7 +44,6 @@ The analysis uses SQL queries to calculate revenue, compare pizza categories, an
 | MySQL | Database management and data analysis |
 | MySQL Workbench | SQL query development and execution |
 | SQL | Data extraction and analysis |
-| GitHub | Project documentation and version control |
 
 ---
 
@@ -84,35 +83,6 @@ The results can support:
 - Menu optimization.
 - Category-wise revenue comparison.
 - Data-driven business decisions.
-
----
-
-## 📂 Project Structure
-
-```text
-Pizza-Sales-SQL-Analysis/
-│
-├── Dataset/
-│   └── Raw_Data/
-│       └── Original CSV Files
-│
-├── SQL/
-│   └── 01_pizza_sales_analysis.sql
-│
-└── README.md
-```
-
----
-
-## 🚀 How to Run This Project
-
-1. Download the raw CSV dataset from the Dataset folder.
-2. Open MySQL Workbench.
-3. Create a new database.
-4. Import the CSV files into their respective tables.
-5. Open the SQL query file from the SQL folder.
-6. Execute the queries.
-7. Analyze the resulting pizza revenue rankings.
 
 ---
 
