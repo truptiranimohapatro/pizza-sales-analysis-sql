@@ -60,6 +60,9 @@ Tables used in the current analysis:
 
 **SQL Query**
 
+SELECT COUNT(order_id) AS total_orders
+FROM orders;
+
 **Output**
 
 ---
