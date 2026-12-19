@@ -92,6 +92,81 @@ ON pizzas.pizza_id = order_details.pizza_id;
 
 ---
 
+### Q3. Identify the highest-priced pizza.
+
+#### SQL Query
+
+```sql
+select pizza_types.name, pizzas.price
+from pizza_types join pizzas
+on pizza_types.pizza_type_id = pizzas.pizza_type_id
+order by pizzas.price DESC limit 1;
+```
+
+#### 🔗 Result
+
+![Total Orders](screenshots/Query_Result-3.jpg)
+
+---
+
+### Q4. Identify the most common pizza size ordered.
+
+#### SQL Query
+
+```sql
+select pizzas.size, count(order_details.order_details_id) as order_count
+from pizzas join order_details
+on pizzas.pizza_id = order_details.pizza_id
+group by pizzas.size order by order_count DESC;
+```
+
+#### 🔗 Result
+
+![Total Orders](screenshots/Query_Result-4.jpg)
+
+---
+
+### Q5. List the top 5 most ordered pizza types along with their quantities.
+
+#### SQL Query
+
+```sql
+select pizza_types.name,
+sum(order_details.quantity) as quantity
+from pizza_types join pizzas
+on pizza_types.pizza_type_id = pizzas.pizza_type_id
+join order_details
+on order_details.pizza_id = pizzas.pizza_id
+group by pizza_types.name order by quantity desc limit 5 ;
+```
+
+#### 🔗 Result
+
+![Total Orders](screenshots/Query_Result-5.jpg)
+
+---
+
+### Q6. Join the necessary tables to find the total quantity of each pizza category ordered.
+
+#### SQL Query
+
+```sql
+select pizza_types.category,
+sum(order_details.quantity) as quantity
+from pizza_types join pizzas
+on pizza_types.pizza_type_id = pizzas.pizza_type_id
+join order_details
+on order_details.pizza_id = pizzas.pizza_id
+group by pizza_types.category order by quantity desc;
+```
+
+#### 🔗 Result
+
+![Total Orders](screenshots/Query_Result-6.jpg)
+
+---
+
+
 ## 👩‍💻 Author
 
 **Trupti Rani Mohapatro**
