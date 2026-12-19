@@ -68,12 +68,3 @@ Tables used in the current analysis:
 
 ---
 
-## 👩‍💻 Author
-
-**Trupti Rani Mohapatro**
-
-🔗 [LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true) | 💻 [GitHub](https://github.com/truptiranimohapatro)
-
-**Trupti Rani Mohapatro**
-
-🔗 [LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true) | 💻 [GitHub](https://github.com/truptiranimohapatro)
