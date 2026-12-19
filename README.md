@@ -69,9 +69,9 @@ SELECT COUNT(*) AS Total_Orders
 FROM orders;
 ```
 
-#### 🔗 Output
+#### 🔗 Result
 
-![Total Orders](screenshots/q1-total-orders.png)
+![Total Orders](screenshots/Query_Result-1.jpg)
 
 ---
 
