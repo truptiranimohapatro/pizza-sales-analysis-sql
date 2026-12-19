@@ -58,9 +58,9 @@ Tables used in the current analysis:
 
 ## Q1. Retrieve the Total Number of Orders Placed
 
-## SQL Query
+**SQL Query**
 
-## Output
+**Output**
 
 ---
 
