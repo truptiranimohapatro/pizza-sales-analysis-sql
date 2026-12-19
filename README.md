@@ -56,7 +56,7 @@ Tables used in the current analysis:
 
 ## 📊 Business Questions & Solutions
 
-## Q1. Retrieve the Total Number of Orders Placed
+## Q1. -- Retrieve the total number of orders placed.
 
 **SQL Query**
 
