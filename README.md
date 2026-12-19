@@ -60,11 +60,18 @@ Tables used in the current analysis:
 
 ## 📊 Business Questions & Solutions
 
-## Q1. -- Retrieve the total number of orders placed.
+### Q1. Retrieve the Total Number of Orders Placed
 
-**SQL Query**
+#### SQL Query
 
-**Output**
+```sql
+SELECT COUNT(*) AS Total_Orders
+FROM orders;
+```
+
+#### 🔗 Output
+
+![Total Orders](screenshots/q1-total-orders.png)
 
 ---
 
