@@ -3,6 +3,10 @@
 
 A SQL-based data analytics project focused on analyzing pizza sales performance, revenue distribution, and product-level trends using MySQL.
 
+![Database](https://img.shields.io/badge/Database-MySQL-blue)
+![Language](https://img.shields.io/badge/Language-SQL-orange)
+![IDE](https://img.shields.io/badge/IDE-MySQL_Workbench-00758F)
+
 ---
 
 ## 🎯 Project Overview
