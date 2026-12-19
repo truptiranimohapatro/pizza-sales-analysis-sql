@@ -88,7 +88,7 @@ ON pizzas.pizza_id = order_details.pizza_id;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-2.jpg)
+![Total Revenue](result-screenshots/Query_Result-2.jpg)
 
 ---
 
@@ -105,7 +105,7 @@ order by pizzas.price DESC limit 1;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-3.jpg)
+![Highest Priced Pizza](result-screenshots/Query_Result-3.jpg)
 
 ---
 
@@ -122,7 +122,7 @@ group by pizzas.size order by order_count DESC;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-4.jpg)
+![Most Common Pizza Size](result-screenshots/Query_Result-4.jpg)
 
 ---
 
@@ -142,7 +142,7 @@ group by pizza_types.name order by quantity desc limit 5 ;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-5.jpg)
+![Top 5 Most Ordered Pizza Types](result-screenshots/Query_Result-5.jpg)
 
 ---
 
@@ -162,7 +162,7 @@ group by pizza_types.category order by quantity desc;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-6.jpg)
+![Total Quantity by Pizza Category](result-screenshots/Query_Result-6.jpg)
 
 ---
 
@@ -177,7 +177,7 @@ group by hour(order_time);
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-7.jpg)
+![Hourly Order Distribution](result-screenshots/Query_Result-7.jpg)
 
 ---
 
@@ -192,7 +192,7 @@ group by category;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-8.jpg)
+![Category-Wise Pizza Distribution](result-screenshots/Query_Result-8.jpg)
 
 ---
 
@@ -210,7 +210,7 @@ group by orders.order_date) as order_quantity;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-9.jpg)
+![Average Daily Pizza Orders](result-screenshots/Query_Result-9.jpg)
 
 ---
 
@@ -230,7 +230,7 @@ group by pizza_types.name order by revenue desc limit 3;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-10.jpg)
+![Top 3 Pizza Types by Revenue](result-screenshots/Query_Result-10.jpg)
 
 ---
 
@@ -256,7 +256,7 @@ ORDER BY revenue_percentage DESC;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-11.jpg)
+![Revenue Contribution by Pizza Category](result-screenshots/Query_Result-11.jpg)
 
 ---
 
@@ -279,7 +279,7 @@ group by orders.order_date) as sales;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-12.jpg)
+![Cumulative Revenue Over Time](result-screenshots/Query_Result-12.jpg)
 
 ---
 
@@ -304,7 +304,7 @@ where rn <= 3;
 
 #### 🔗 Result
 
-![Total Orders](result-screenshots/Query_Result-13.jpg)
+![Top 3 Pizza Types by Revenue in Each Category](result-screenshots/Query_Result-13.jpg)
 
 ---
 
