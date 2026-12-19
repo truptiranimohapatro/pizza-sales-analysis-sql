@@ -46,10 +46,6 @@ The analysis uses SQL queries to calculate revenue, compare pizza categories, an
 
 ## 📁 Dataset Description
 
-The project uses raw pizza sales data stored in CSV format.
-
-**Dataset Folder:** `https://drive.google.com/file/d/1qqaPxPLcYo_t0WHtUaVBxBHYx5qZTcYy/view?usp=sharing`
-
 Tables used in the current analysis:
 - `pizza_types` 
 - `pizzas` 
@@ -60,11 +56,11 @@ Tables used in the current analysis:
 
 ## 📊 Business Questions & Solutions
 
-**Q1. Retrieve the Total Number of Orders Placed**
+## Q1. Retrieve the Total Number of Orders Placed
 
-**SQL Query**
+## SQL Query
 
-**Output**
+## Output
 
 ---
 
