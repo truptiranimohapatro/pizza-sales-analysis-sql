@@ -11,29 +11,13 @@ This project focuses on analyzing pizza sales data using MySQL to extract meanin
 
 The analysis uses SQL queries to calculate revenue, compare pizza categories, and identify the top 3 pizza types based on revenue within each category.
 
-## 📊 Project Objectives
+## 📊 Objectives
 
 - Calculate sales and revenue metrics.
 - Analyze customer ordering patterns.
 - Identify best-selling pizzas.
 - Compare pizza categories.
 - Apply advanced SQL concepts to solve business problems.
-
----
-
-## 🔍 SQL Analysis
-
-### Top 3 Pizza Types by Revenue in Each Category
-
-**Business Question:** Which are the top 3 pizza types based on revenue for each pizza category?
-
-**Analysis Approach:**
-- Joined `pizza_types`, `pizzas`, and `order_details` tables.
-- Calculated revenue using quantity multiplied by pizza price.
-- Grouped revenue by pizza category and pizza name.
-- Used the `RANK()` window function to rank pizza types.
-- Applied `PARTITION BY` to rank products within each category.
-- Filtered the top 3 ranked pizza types.
 
 ---
 
@@ -64,7 +48,7 @@ The analysis uses SQL queries to calculate revenue, compare pizza categories, an
 
 The project uses raw pizza sales data stored in CSV format.
 
-**Dataset Folder:** `Dataset/Raw_Data/`
+**Dataset Folder:** `https://drive.google.com/file/d/1qqaPxPLcYo_t0WHtUaVBxBHYx5qZTcYy/view?usp=sharing`
 
 Tables used in the current analysis:
 - `pizza_types` 
@@ -74,11 +58,13 @@ Tables used in the current analysis:
 
 ---
 
-📊 Business Questions & Solutions
+## 📊 Business Questions & Solutions
 
-Q1. Retrieve the Total Number of Orders Placed
+**Q1. Retrieve the Total Number of Orders Placed**
 
-SQL Query
+**SQL Query**
+
+**Output**
 
 ---
 
@@ -86,13 +72,8 @@ SQL Query
 
 **Trupti Rani Mohapatro**
 
-Aspiring Data Analyst | Excel | Power BI | MySQL | Python
+🔗 [LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true) | 💻 [GitHub](https://github.com/truptiranimohapatro)
 
-🔗 GitHub: (https://github.com/truptiranimohapatro)
+**Trupti Rani Mohapatro**
 
-🔗 LinkedIn: (https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true)
-
----
-
-⭐ If you find this project useful, consider giving it a star!
-
+🔗 [LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true) | 💻 [GitHub](https://github.com/truptiranimohapatro)
