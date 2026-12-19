@@ -231,6 +231,7 @@ group by pizza_types.name order by revenue desc limit 3;
 #### 🔗 Result
 
 ![Top 3 Pizza Types by Revenue](result-screenshots/Query_Result-10.jpg)
+
 ---
 
 ### Q11. Calculate the percentage contribution of each pizza type to total revenue.
