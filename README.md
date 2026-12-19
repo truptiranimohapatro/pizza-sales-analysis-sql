@@ -60,7 +60,7 @@ Tables used in the current analysis:
 
 ## 📊 Business Questions & Solutions
 
-### Q1. Retrieve the Total Number of Orders Placed
+### Q1. Retrieve the Total Number of Orders Placed.
 
 #### SQL Query
 
@@ -72,6 +72,23 @@ FROM orders;
 #### 🔗 Result
 
 ![Total Orders](screenshots/Query_Result-1.jpg)
+
+---
+
+### Q2. Calculate the total revenue generated from pizza sales.
+
+#### SQL Query
+
+```sql
+SELECT ROUND(SUM(order_details.quantity * pizzas.price), 2) AS total_sales
+FROM order_details
+JOIN pizzas
+ON pizzas.pizza_id = order_details.pizza_id;
+```
+
+#### 🔗 Result
+
+![Total Orders](screenshots/Query_Result-2.jpg)
 
 ---
 
